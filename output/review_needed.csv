@@ -1,0 +1,3 @@
+﻿farmer_row,farmer_name,unit,pack_size,delivered,sale_price,mrp,reason,candidates
+8,Papaya,kg,1,5,55,55,unit_mismatch,22016 | Papaya | 1 Piece [950 - 1050 gm] | 55/55 | Veggies & Fruits
+10,Rose Apple,kg,0.25,2,45,50,size_mismatch,22000 | Rose Apple/Panneer - Natural | 500 gm [आधा किलो] | 145/150 | Veggies & Fruits ; 22001 | Rose Apple/Panneer - Natural | 1 kg [एक किलो] | 279/300 | Veggies & Fruits

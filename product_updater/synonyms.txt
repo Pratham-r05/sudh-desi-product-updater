@@ -1,0 +1,48 @@
+# One group per line: names that mean the same thing, separated by "|".
+# A wrong entry can change the price of the wrong product. Add a pair only when it is certain.
+# The longest name wins: "shimla mirch" is capsicum, never chilli.
+
+# Vegetables
+aloo | potato | आलू
+shakarkand | shakarkandi | sweet potato | शकरकंद
+tamatar | tomato | टमाटर
+pyaz | pyaaz | onion | प्याज | प्याज़
+gobhi | gobi | cauliflower | phool gobhi | phool gobi | गोभी | फूलगोभी | फूल गोभी
+patta gobhi | patta gobi | band gobhi | band gobi | cabbage | पत्ता गोभी | पत्तागोभी | बंद गोभी
+ganth gobhi | ganth gobi | knol khol | kohlrabi | गांठ गोभी
+shimla mirch | capsicum | शिमला मिर्च
+hari mirch | green chilli | green chili | हरी मिर्च
+chilli | chili
+bhindi | lady finger | ladies finger | okra | भिंडी
+baingan | brinjal | eggplant | बैंगन
+lauki | ghiya | bottle gourd | लौकी
+karela | bitter gourd | करेला
+tori | turai | ridge gourd | तोरी
+kaddu | pumpkin | कद्दू
+gajar | carrot | गाजर
+mooli | radish | मूली
+adrak | ginger | अदरक
+lehsun | lahsun | garlic | लहसुन
+dhaniya | coriander | धनिया
+pudina | mint | पुदीना
+palak | spinach | पालक
+methi | fenugreek | मेथी
+matar | peas | मटर
+arbi | colocasia | अरबी
+kheera | cucumber | खीरा
+chukandar | beetroot | चुकंदर
+tej patta | bay leaf
+
+# Fruits
+nimbu | lemon | नींबू
+kela | banana | केला
+aam | mango | आम
+papita | papaya | पपीता
+seb | apple | सेब
+angoor | grapes | अंगूर
+anar | pomegranate | अनार
+
+# Describing words
+kacha | kachha | kachcha | kaccha | raw | कच्चा
+yellow | पीला | पीली
+red | लाल

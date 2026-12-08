@@ -1,0 +1,10 @@
+﻿product_row,item_code,product_name,size,field,old,new,changed,farmer_row,farmer_name,source,stock_mode,warning
+89,22004,Palak / Spinach - Natural,1 Bundle,price,29,29,no,3,Palak,auto,delivered,
+89,22004,Palak / Spinach - Natural,1 Bundle,mrp_price,30,30,no,3,Palak,auto,delivered,
+89,22004,Palak / Spinach - Natural,1 Bundle,stock,990,1035,yes,3,Palak,auto,delivered,
+517,22014,Yellow Capsicum - Natural,250 gm,price,69,55,yes,4,Yellow Capsicum,auto,delivered,stock +2 is Delivered Qnty; Delivered / Pack Size is 8 packs (--stock-mode packs)
+517,22014,Yellow Capsicum - Natural,250 gm,mrp_price,70,55,yes,4,Yellow Capsicum,auto,delivered,stock +2 is Delivered Qnty; Delivered / Pack Size is 8 packs (--stock-mode packs)
+517,22014,Yellow Capsicum - Natural,250 gm,stock,0,2,yes,4,Yellow Capsicum,auto,delivered,stock +2 is Delivered Qnty; Delivered / Pack Size is 8 packs (--stock-mode packs)
+527,22020,Raw Banana (For Curry) - Natural,1 Piece,price,25,21,yes,7,Raw Banana,auto,delivered,
+527,22020,Raw Banana (For Curry) - Natural,1 Piece,mrp_price,25,25,no,7,Raw Banana,auto,delivered,
+527,22020,Raw Banana (For Curry) - Natural,1 Piece,stock,1,5,yes,7,Raw Banana,auto,delivered,

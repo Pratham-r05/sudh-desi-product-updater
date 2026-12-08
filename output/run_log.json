@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-08T18:03:03+00:00",
+  "product": {
+    "path": "input/Product Details XL.xls",
+    "sha256": "d64c1f3e4852119968ab7f14498a76d355ac279852916fce42055469f24a9880"
+  },
+  "farmer": {
+    "path": "input/Farmer Extract XL.xls",
+    "sha256": "00a7616fd30db8c7240fb41aa20d990511949f6ce1730878cb5e53ae349e1b87"
+  },
+  "stock_mode": "delivered",
+  "farmer_rows": 9,
+  "empty_rows_skipped": 0,
+  "counts": {
+    "AUTO": 3,
+    "REVIEW": 2,
+    "UNMATCHED": 4,
+    "INVALID": 0,
+    "MANUAL": 0,
+    "SKIPPED": 0
+  },
+  "warnings": [
+    "farmer row 4: stock +2 is Delivered Qnty; Delivered / Pack Size is 8 packs (--stock-mode packs)"
+  ]
+}
